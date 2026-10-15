@@ -19,4 +19,4 @@
 ## Liên kết Nhanh
 * **GitHub Organization:** [[LO1-DomDom]
 ](https://github.com/LO1-DomDom)
-* **GitHub Project Board:** [[Projects]](https://github.com/LO1-DomDom/NestDecor/projects)
+* **GitHub Project Board:** [[Projects]](https://github.com/orgs/LO1-DomDom/projects/1)
