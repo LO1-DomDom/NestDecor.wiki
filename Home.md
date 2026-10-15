@@ -17,6 +17,6 @@
 | 4 | **Nguyễn Hoàng Gia Bảo** | 2310242 | Technical Lead & Coordinator | Project Foundation, Wiki Setup, Direction & Rationale |
 
 ## 🔗 Liên kết Nhanh
-* **GitHub Organization:** [[Insert Link]
+* **GitHub Organization:** [[LO1-DomDom]
 ](https://github.com/LO1-DomDom)
-* **GitHub Project Board:** [[Insert Link]](https://github.com/LO1-DomDom/NestDecor/projects)
+* **GitHub Project Board:** [[Projects]](https://github.com/LO1-DomDom/NestDecor/projects)
