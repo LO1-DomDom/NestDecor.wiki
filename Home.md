@@ -1,6 +1,6 @@
 # 🏡 NestDecor - AI-Powered Room Decoration App
 > **Môn học:** CO3043 – Mobile Application Development  
-> **Giảng viên hướng dẫn:** Hoàng Lê Hải Thanh 
+> **Giảng viên hướng dẫn:** Hoàng Lê Hải Thanh
 > **Nhóm thực hiện:** L01- DomDom
 
 ---
