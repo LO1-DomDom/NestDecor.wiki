@@ -6,7 +6,9 @@
 ---
 
 ## Tổng quan Dự án
-**NestDecor** là ứng dụng di động hỗ trợ người dùng tự trang trí và sắp xếp lại không gian sống (phòng ngủ, phòng trọ, góc làm việc) bằng công nghệ **On-Device AI**. Chỉ với một cú chụp ảnh, ứng dụng sẽ tự động phân tích bố cục, nhận diện vật thể và đề xuất phong cách trang trí cùng danh sách sản phẩm decor phù hợp.
+**NestDecor** là ứng dụng di động hỗ trợ người dùng lập kế hoạch trang trí phòng dựa trên ảnh không gian thực tế, phong cách mong muốn và ngân sách. Ứng dụng dự kiến sử dụng **Gemini API** để phân tích yêu cầu và đánh giá phương án, dịch vụ tìm kiếm sản phẩm để thu thập thông tin mua sắm, và **backend Node.js + Express** để kiểm tra các ràng buộc ngân sách và tạo các phương án hợp lệ.
+
+Kết quả hướng đến là **danh sách sản phẩm có thông tin nguồn và giá tham khảo**, tổng ngân sách, giải thích lựa chọn và **gợi ý khu vực bố trí trên ảnh phòng bằng marker/callout**. Đây là hướng dẫn trực quan, **không phải mô phỏng 3D, AR hay xác nhận kích thước/vị trí lắp đặt chính xác**. Người dùng có thể thay đổi hoặc loại bỏ sản phẩm và lưu phương án.
 
 ## Thành viên nhóm & Phân công
 | STT | Họ và Tên | MSSV | Vai trò chính | Hạng mục phụ trách Assignment 1 |
